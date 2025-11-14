@@ -1,0 +1,12 @@
+.sidebar {
+  position: fixed;
+  top: 500px; 
+  left: 20px;
+  width: 250px; 
+  height: calc(100vh - 120px); 
+  overflow-y: auto; 
+  background-color: #fff; optionnel : fond pour lisibilité
+  border-right: 1px solid #ddd;
+  padding: 16px;
+  
+}

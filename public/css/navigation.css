@@ -1,0 +1,142 @@
+/* Style global pour le body */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+/* Styles généraux pour la barre de navigation */
+nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: #333;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1920px;
+  margin: 0 30px;
+}
+
+nav ul li {
+  position: relative;
+  margin-inline: 18px;
+  font-weight: 700;
+}
+
+nav ul li a,
+nav .auth-links a,
+nav ul li .logo {
+  display: block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+  font-size: 20px;
+}
+
+nav ul li a:hover,
+nav .auth-links a:hover,
+nav ul li .logo:hover {
+  background-color: #555;
+  border-radius: 4px;
+}
+
+nav ul li .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav form {
+  display: flex;
+  align-items: center;
+}
+
+nav form input[type="text"] {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  margin-right: 10px;
+  width: 200px;
+  font-size: 14px;
+}
+
+nav form input[type="text"]:focus {
+  outline: none;
+  border: 2px solid #fff;
+}
+
+nav .auth-links {
+  display: flex;
+  align-items: center;
+}
+
+nav .auth-links a {
+  margin-left: 10px;
+}
+
+/* Dropdown */
+nav ul li .dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #444;
+  min-width: 200px;
+  z-index: 100;
+}
+
+nav ul li:hover .dropdown {
+  display: block;
+}
+
+nav ul li .dropdown li a {
+  padding: 10px 20px;
+}
+
+nav ul li .dropdown li a:hover {
+  background-color: #666;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  nav ul li,
+  nav .auth-links {
+    width: 100%;
+  }
+
+  nav form input[type="text"] {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  nav .auth-links {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  nav .auth-links a {
+    margin-left: 0;
+    margin-top: 5px;
+  }
+}
